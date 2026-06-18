@@ -1,0 +1,39 @@
+{
+  "project_type": "dashboard",
+  "modules": [
+    "dashboard",
+    "settings",
+    "profile",
+    "notifications"
+  ],
+  "pages": [
+    "home",
+    "dashboard",
+    "settings",
+    "profile",
+    "notifications",
+    "login",
+    "register"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "login",
+      "register"
+    ],
+    "user": [
+      "home",
+      "dashboard",
+      "settings",
+      "profile",
+      "notifications"
+    ],
+    "admin": [
+      "dashboard",
+      "settings",
+      "profile",
+      "notifications",
+      "admin_panel"
+    ]
+  }
+}
